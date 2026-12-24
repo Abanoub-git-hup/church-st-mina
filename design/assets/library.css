@@ -48,3 +48,15 @@
 /* غلاف مرفوع كصورة بدل الغلاف بالشعار */
 .bul-cover.has-img{display:block;padding:0;background:var(--cream)}
 .bul-cover.has-img img{width:100%;height:100%;object-fit:cover;border-radius:0;box-shadow:none;margin:0}
+/* بطاقات الفيديو بصور مصغرة مثل يوتيوب */
+.sermon.has-thumb{padding:0;gap:0;overflow:hidden}
+.sermon.has-thumb .yt-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#120d0a;border-bottom:1px solid var(--line)}
+.sermon.has-thumb .yt-thumb img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform var(--t-base) var(--ease)}
+.sermon.has-thumb:hover .yt-thumb img{transform:scale(1.07)}
+.sermon.has-thumb .yt-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,9,7,.15) 0%,rgba(12,9,7,.45) 100%);pointer-events:none}
+.sermon.has-thumb .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(207,164,97,.92);color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform var(--t-base) var(--ease),background var(--t-fast)}
+.sermon.has-thumb:hover .yt-play{transform:translate(-50%,-50%) scale(1.08);background:var(--gold-soft)}
+.sermon.has-thumb .yt-play svg{width:22px;height:22px;fill:currentColor;margin-inline-end:-2px}
+.sermon.has-thumb .yt-badge{position:absolute;top:12px;inset-inline-end:12px;z-index:2;padding:4px 10px;border-radius:999px;font-size:.75rem;color:var(--cream);background:rgba(16,12,9,.72);backdrop-filter:blur(6px);border:1px solid rgba(246,236,220,.18)}
+.sermon.has-thumb .sermon-bd{padding:var(--s-5);display:flex;flex-direction:column;gap:var(--s-3);flex:1}
+@media (max-width:600px){.sermon.has-thumb .sermon-bd{padding:var(--s-3);gap:var(--s-2)}.sermon.has-thumb .yt-play{width:42px;height:42px}.sermon.has-thumb .yt-play svg{width:17px;height:17px}.sermon.has-thumb .yt-badge{top:8px;inset-inline-end:8px;font-size:.7rem;padding:2px 8px}}
