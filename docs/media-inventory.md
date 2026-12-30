@@ -14,6 +14,7 @@
 - **الكنيسة / القمص كيرلس روماني:** فيسبوك `https://www.facebook.com/santmarychurch` — يوتيوب `https://www.youtube.com/@%D8%A7%D9%84%D9%82%D9%85%D8%B5%D9%83%D9%8A%D8%B1%D9%84%D8%B3%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A`
 - **كورال ترينتي:** يوتيوب `https://www.youtube.com/@trinity1023/videos` — فيسبوك `https://www.facebook.com/profile.php?id=100085904696499`
 - **مسرح الأنبا موسى الأسود:** فيسبوك `https://www.facebook.com/profile.php?id=61555716387999`
+- **حساب الكنيسة على ساوند كلاود:** `https://soundcloud.com/st-mina-church-665818675`
 
 ### جدول القداسات المعتاد (من `worship/schedule-regular.jpg`)
 
