@@ -14,7 +14,8 @@
   $("#nextMass").textContent = (ahead === 0 ? "اليوم · " : ahead === 1 ? "غدًا · " : "") + days[next.d];
   $("#nextMassTime").textContent = next.t;
 
-  $("#allPhotos").addEventListener("click", () => $(".gcl .g").click());
+  const allBtn = $("#allPhotos");
+  if (allBtn) allBtn.addEventListener("click", () => { const g = $(".gcl .g"); if (g) g.click(); });
 
   // ---------- فقاعة المقولة: بتلف على أقوال الآباء من قسمها كل 6 ثواني ----------
   // النص القصير في data-short على كل قول، والاسم في data-cap. ولو الصفحة مستخبية بتقف

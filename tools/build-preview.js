@@ -78,7 +78,11 @@ const assets = path.join(design, 'assets');
 if (fs.existsSync(assets)) {
   fs.cpSync(assets, path.join(dist, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(assets)) {
-    for (const m of fs.readFileSync(path.join(assets, f), 'utf8').matchAll(/\.\.\/\.\.\/(media\/[^"')\s]+)/g)) used.add(decodeURI(m[1]));
+    const txt = fs.readFileSync(path.join(assets, f), 'utf8');
+    for (const m of txt.matchAll(/\.\.\/\.\.\/(media\/[^"')\s]+)/g)) used.add(decodeURI(m[1]));
+    if (f === 'albums-data.js') {
+      for (const m of txt.matchAll(/"(media\/[^"]+)"/g)) used.add(decodeURI(m[1]));
+    }
   }
 }
 

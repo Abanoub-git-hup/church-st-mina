@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<script>document.documentElement.classList.add('anim');try{if(!localStorage.getItem('stmina-intro')){document.documentElement.classList.add('intro');window.STMINA_INTRO={v:'../media/motion/veil-intro.mp4',p:'../media/motion/veil-intro-poster.jpg'}}}catch(e){}</script>
+<script>document.documentElement.classList.add('anim');</script>
 <title>فريق الكشافة &#8211; كنيسة السيدة العذراء ومارمينا والبابا كيرلس السادس</title>
 <link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
 <link rel='dns-prefetch' href='//fonts.googleapis.com' />
@@ -27,6 +27,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='stmina-fonts-css' href='https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600&#038;family=Amiri:ital,wght@0,400;0,700;1,400&#038;display=swap' media='all' />
 <link rel='stylesheet' id='stmina-site-css' href='assets/site.css' media='all' />
 <link rel='stylesheet' id='stmina-service-css' href='assets/service.css' media='all' />
+<link rel='stylesheet' id='stmina-albums-css' href='assets/albums.css' media='all' />
 <link rel="icon" href="../media/brand/logo.png" sizes="32x32" />
 <link rel="icon" href="../media/brand/logo.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="../media/brand/logo.png" />
@@ -139,7 +140,22 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	
 	
 	
-			<!-- خدمات تانية في نفس المجموعة -->
+			<!-- SERVICE-ALBUMS-START -->
+	<section class="sec deep" id="service-albums" aria-labelledby="t-svc-albums">
+		<div class="wrap">
+			<div class="more-head">
+				<div>
+					<span class="eyebrow" data-rise>أنشطة ومخيمات الكشافة</span>
+					<h2 class="title" id="t-svc-albums" data-split>ألبوم صور <b>فريق الكشافة</b></h2>
+				</div>
+				<a class="am-drive-btn" href="https://drive.google.com/drive/folders/1mHIA7lQf5avxRXDSwb0jqyxDcdQpUI_D" target="_blank" rel="noopener" data-rise><span>أرشيف جوجل درايف</span><svg class="icon" aria-hidden="true"><use href="#i-nw"/></svg></a>
+			</div>
+			<div class="album-grid" data-albums-container data-albums-category="scouts" aria-label="ألبومات الخدمة"></div>
+		</div>
+	</section>
+<!-- SERVICE-ALBUMS-END -->
+
+<!-- خدمات تانية في نفس المجموعة -->
 		<section class="sec deep" aria-labelledby="t-more">
 			<div class="wrap">
 				<div class="more-head">
@@ -209,5 +225,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script defer id="gsap-js" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script defer id="gsap-scrolltrigger-js" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script defer id="stmina-site-js" src="assets/site.js"></script>
+<script defer src="assets/albums-data.js"></script>
+<script defer src="assets/albums.js"></script>
 </body>
 </html>

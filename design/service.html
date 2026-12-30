@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<script>document.documentElement.classList.add('anim');try{if(!localStorage.getItem('stmina-intro')){document.documentElement.classList.add('intro');window.STMINA_INTRO={v:'../media/motion/veil-intro.mp4',p:'../media/motion/veil-intro-poster.jpg'}}}catch(e){}</script>
+<script>document.documentElement.classList.add('anim');</script>
 <title>اجتماع الشباب &#8211; كنيسة السيدة العذراء ومارمينا والبابا كيرلس السادس</title>
 <link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
 <link rel='dns-prefetch' href='//fonts.googleapis.com' />
@@ -27,6 +27,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='stmina-fonts-css' href='https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600&#038;family=Amiri:ital,wght@0,400;0,700;1,400&#038;display=swap' media='all' />
 <link rel='stylesheet' id='stmina-site-css' href='assets/site.css' media='all' />
 <link rel='stylesheet' id='stmina-service-css' href='assets/service.css' media='all' />
+<link rel='stylesheet' id='stmina-albums-css' href='assets/albums.css' media='all' />
 <link rel="icon" href="../media/brand/logo.png" sizes="32x32" />
 <link rel="icon" href="../media/brand/logo.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="../media/brand/logo.png" />
@@ -192,7 +193,51 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			</div>
 		</section>
 	
-			<!-- خدمات تانية في نفس المجموعة -->
+			<!-- YOUTH-VIDEOS-START -->
+	<section class="sec pool-l" id="youth-videos" aria-labelledby="t-yvid">
+		<div class="wrap">
+			<div class="more-head">
+				<div>
+					<span class="eyebrow" data-rise>ميديا اجتماع الشباب</span>
+					<h2 class="title" id="t-yvid" data-split>فيديوهات <b>خدمة الشباب</b></h2>
+				</div>
+			</div>
+			<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:var(--s-6)">
+				<div style="border-radius:22px;overflow:hidden;border:1px solid rgba(243,201,135,.26);background:rgba(255,244,228,.04);padding:14px" data-rise>
+					<video controls playsinline preload="metadata" poster="../media/services/youth/youth-meeting-2026.webp" style="width:100%;border-radius:14px;aspect-ratio:16/9;background:#0d0906;display:block">
+						<source src="../media/videos/youth-opening-party-2027.mp4" type="video/mp4">
+					</video>
+					<h3 style="margin:12px 6px 4px;font-size:1.05rem;color:#FFF8EE">حفلة بداية خدمة 2027</h3>
+					<p style="margin:0 6px 4px;font-size:.85rem;color:var(--cream-2)">فيديو من حفلة انطلاق خدمة الشباب للعام الجديد.</p>
+				</div>
+				<div style="border-radius:22px;overflow:hidden;border:1px solid rgba(243,201,135,.26);background:rgba(255,244,228,.04);padding:14px" data-rise>
+					<video controls playsinline preload="metadata" poster="../media/albums/youth-anbar-11-2026/youth-anbar-11-2026-01.jpg" style="width:100%;border-radius:14px;aspect-ratio:16/9;background:#0d0906;display:block">
+						<source src="../media/videos/youth-anbar-11-2026.mp4" type="video/mp4">
+					</video>
+					<h3 style="margin:12px 6px 4px;font-size:1.05rem;color:#FFF8EE">مؤتمر الشباب 2026 — عنبر 11</h3>
+					<p style="margin:0 6px 4px;font-size:.85rem;color:var(--cream-2)">لقطات مصورة من مؤتمر الشباب عنبر 11 لعام 2026.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+<!-- YOUTH-VIDEOS-END -->
+
+<!-- SERVICE-ALBUMS-START -->
+	<section class="sec deep" id="service-albums" aria-labelledby="t-svc-albums">
+		<div class="wrap">
+			<div class="more-head">
+				<div>
+					<span class="eyebrow" data-rise>رحلات ومؤتمرات وأمسيات</span>
+					<h2 class="title" id="t-svc-albums" data-split>ألبومات صور <b>اجتماع الشباب</b></h2>
+				</div>
+				<a class="am-drive-btn" href="https://drive.google.com/drive/folders/1mHIA7lQf5avxRXDSwb0jqyxDcdQpUI_D" target="_blank" rel="noopener" data-rise><span>أرشيف جوجل درايف</span><svg class="icon" aria-hidden="true"><use href="#i-nw"/></svg></a>
+			</div>
+			<div class="album-grid" data-albums-container data-albums-category="youth" aria-label="ألبومات الخدمة"></div>
+		</div>
+	</section>
+<!-- SERVICE-ALBUMS-END -->
+
+<!-- خدمات تانية في نفس المجموعة -->
 		<section class="sec deep" aria-labelledby="t-more">
 			<div class="wrap">
 				<div class="more-head">
@@ -211,7 +256,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <a class="svc" data-g="meet" href="service-6.html" data-rise>
 		<img width="1024" height="768" src="../media/worship/deacons.webp" srcset="../media/worship/deacons-sm.webp 360w, ../media/worship/deacons.webp 960w" sizes="(max-width:360px) 100vw, 960px" class="grade wp-post-image" alt="" loading="lazy" decoding="async" />	<span class="arrow"><svg class="icon"><use href="#i-nw"/></svg></span>
 		<small>الاجتماعات</small>
-	<h3>اجتماع الألحان</h3>
+	<h3>خدمة الشمامسة</h3>
 </a>
 <a class="svc temp" data-g="meet" href="service-7.html" data-rise>
 		<img width="817" height="1024" src="../media/church/nave-real.jpeg" class="grade wp-post-image" alt="" loading="lazy" decoding="async" />	<span class="arrow"><svg class="icon"><use href="#i-nw"/></svg></span>
@@ -267,5 +312,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script defer id="gsap-js" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script defer id="gsap-scrolltrigger-js" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script defer id="stmina-site-js" src="assets/site.js"></script>
+<script defer src="assets/albums-data.js"></script>
+<script defer src="assets/albums.js"></script>
 </body>
 </html>

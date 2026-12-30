@@ -14,11 +14,10 @@
 /* الفقاعات الخمسة تحت الآية: أحجام ومستويات مختلفة، وكل واحدة بتطفو على مهلها (حركة float في site.css) */
 .hcirc{display:flex;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:var(--s-5) var(--s-6);margin-top:var(--s-6)}
 .hc{position:relative;flex:none;width:var(--w);aspect-ratio:1;display:block;color:inherit}
-.hc.next{--w:clamp(128px,10.6vw,150px)}
-.hc.live{--w:clamp(116px,9.8vw,140px);margin-top:-8px}
-.hc.fathers{--w:clamp(124px,10.6vw,150px);margin-top:46px}
-.hc.youth{--w:clamp(110px,9.2vw,132px);margin-top:-14px}
-.hc.quote{--w:clamp(124px,10.2vw,146px);margin-top:40px}
+.hc.next{--w:clamp(132px,11vw,156px)}
+.hc.live{--w:clamp(120px,10vw,144px);margin-top:-8px}
+.hc.origin{--w:clamp(130px,11vw,154px);margin-top:34px}
+.hc.youth{--w:clamp(118px,9.8vw,140px);margin-top:-6px}
 .hc .bi{box-shadow:0 30px 70px -25px rgba(0,0,0,.75),0 0 0 1px rgba(243,201,135,.3)}
 .hc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .hc:hover img{transform:scale(1.08)}
@@ -53,27 +52,225 @@ a.hc.glass:hover .bi{box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 24px 50px 
 .hc .play.book::after{animation:none;opacity:.5}
 .hc .lbl.read::before{display:none}
 .hc .lbl::before{content:"";width:8px;height:8px;border-radius:50%;background:#E5634F;box-shadow:0 0 0 4px rgba(229,99,79,.25)}
-/* الموبايل: صفين، القداس والمقولة فوق، والصور التلاتة تحت */
+/* الموبايل: 4 فقاعات متوازنة */
 @media (max-width:600px){
   .hero-center{padding:var(--s-6) var(--gut) var(--s-12)}
   .hero .hello{margin-bottom:var(--s-6)}
-  .hcirc{gap:var(--s-3);margin-top:var(--s-8)}
-  .hc.next{--w:36vw;margin-top:0}
-  .hc.quote{order:1}
-  .hc.photo{order:2}
-  .hc.live{--w:25vw;margin-top:4px}
-  .hc.fathers{--w:27vw;margin-top:-8px}
-  .hc.youth{--w:25vw;margin-top:10px}
-  .hc.quote{--w:40vw;margin-top:22px}
+  .hcirc{gap:var(--s-4);margin-top:var(--s-8)}
+  .hc.next{--w:37vw;margin-top:0}
+  .hc.origin{--w:37vw;margin-top:14px}
+  .hc.live{--w:33vw;margin-top:0}
+  .hc.youth{--w:33vw;margin-top:12px}
   .hc-tx{padding:12%}
-  .hc-tx b{font-size:.74rem}
-  .hc.quote b{font-size:.68rem}
-  .hc-tx small{font-size:.64rem}
-  .hc.fathers small,.hc.youth small{display:none}
+  .hc-tx b{font-size:.76rem}
+  .hc-tx small{font-size:.66rem}
   .hc.next .h{font-size:1.05rem}
   .hc .play{width:34px;height:34px}
-  .hc .lbl{font-size:.72rem}
+  .hc .lbl{font-size:.74rem}
 }
+
+/* ===== قسم نشأة الكنيسة الضخم في الرئيسية ===== */
+.origin-hero{
+  display:grid;
+  gap:var(--s-12);
+  align-items:center;
+}
+@media (min-width:960px){
+  .origin-hero{grid-template-columns:1.15fr .85fr;gap:var(--s-16)}
+}
+.origin-quote{
+  margin:var(--s-6) 0 0;
+  padding:var(--s-5) var(--s-6);
+  border-inline-start:3px solid var(--gold);
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(243,201,135,.1),rgba(255,244,228,.02));
+  font-family:var(--f-verse);
+  font-size:clamp(1.02rem,1.4vw,1.2rem);
+  line-height:1.85;
+  color:var(--cream);
+}
+.origin-quote cite{
+  display:block;
+  margin-top:var(--s-2);
+  font-family:inherit;
+  font-style:normal;
+  font-size:.82rem;
+  color:var(--gold-soft);
+}
+.origin-visual{
+  display:flex;
+  flex-direction:column;
+  gap:var(--s-5);
+}
+.origin-frame{
+  position:relative;
+  border-radius:28px;
+  overflow:hidden;
+  aspect-ratio:4 / 3;
+  border:1px solid rgba(243,201,135,.32);
+  box-shadow:0 36px 80px -30px rgba(0,0,0,.78);
+}
+.origin-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.origin-frame .badge{
+  position:absolute;
+  inset-inline:16px;
+  bottom:16px;
+}
+.origin-stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+@media (max-width:600px){
+  .origin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.ostat{
+  padding:14px 10px;
+  border-radius:18px;
+  text-align:center;
+  border:1px solid rgba(243,201,135,.22);
+  background:rgba(255,244,228,.04);
+}
+.ostat b{
+  display:block;
+  font-size:clamp(1.25rem,2vw,1.65rem);
+  font-weight:600;
+  color:var(--gold-soft);
+  line-height:1.2;
+}
+.ostat span{
+  display:block;
+  margin-top:4px;
+  font-size:.74rem;
+  color:var(--cream-2);
+}
+
+/* شريط مراحل البناء الخمس بستايل الفقاعات الدائرية */
+.origin-stages-wrap{
+  margin-top:var(--s-12);
+  padding-top:var(--s-10);
+  border-top:1px solid rgba(243,201,135,.16);
+}
+.origin-stages{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:var(--s-5);
+  margin-top:var(--s-6);
+}
+@media (max-width:960px){
+  .origin-stages{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .origin-stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4)}
+}
+.ostage{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:10px;
+  color:inherit;
+  text-decoration:none;
+}
+.ostage-orb{
+  position:relative;
+  width:min(148px,100%);
+  aspect-ratio:1;
+  border-radius:50%;
+  overflow:hidden;
+  box-shadow:0 20px 44px -18px rgba(0,0,0,.75),0 0 0 2px rgba(243,201,135,.32);
+  transition:transform .45s var(--ease),box-shadow .4s var(--ease);
+}
+.ostage:hover .ostage-orb{
+  transform:translateY(-5px) scale(1.04);
+  box-shadow:0 26px 56px -16px rgba(0,0,0,.85),0 0 0 2.5px var(--gold-soft);
+}
+.ostage-orb img{width:100%;height:100%;object-fit:cover;display:block}
+.ostage-yr{
+  font-size:.74rem;
+  color:var(--gold-soft);
+  font-weight:500;
+}
+.ostage h3{
+  margin:0;
+  font-size:.9rem;
+  font-weight:500;
+  color:var(--cream);
+  line-height:1.4;
+}
+
+.origin-fathers{
+  margin-top:var(--s-10);
+  padding:var(--s-6);
+  border-radius:24px;
+  border:1px solid rgba(243,201,135,.18);
+  background:rgba(255,244,228,.03);
+}
+.origin-fathers-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:var(--s-4);
+  margin-bottom:var(--s-5);
+}
+.origin-fathers-head h3{margin:0;font-size:1.1rem;color:var(--cream)}
+
+/* شريط أحداث الخدمات أسفل قسم الخدمات */
+.svc-events-block{
+  margin-top:var(--s-14);
+  padding-top:var(--s-12);
+  border-top:1px solid rgba(243,201,135,.18);
+}
+
+/* شريط الفيديوهات والميديا في قسم المكتبة والميديا */
+.media-reels{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:var(--s-5);
+  margin-top:var(--s-10);
+}
+.mreel{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:var(--s-5);
+  border-radius:22px;
+  border:1px solid rgba(243,201,135,.22);
+  background:linear-gradient(160deg,rgba(255,244,228,.08),rgba(255,244,228,.02));
+  color:inherit;
+  text-decoration:none;
+  transition:transform .35s var(--ease),border-color .35s var(--ease);
+}
+.mreel:hover{
+  transform:translateY(-4px);
+  border-color:var(--gold-soft);
+}
+.mreel .mtop{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+.mreel .mplay{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  background:rgba(243,201,135,.16);
+  color:var(--gold-soft);
+  display:grid;
+  place-items:center;
+}
+.mreel .mplay .icon{width:16px;height:16px;fill:currentColor}
+.mreel small{font-size:.76rem;color:var(--gold-soft)}
+.mreel h3{margin:2px 0 0;font-size:1.02rem;color:#FFF8EE}
+.mreel p{margin:0;font-size:.84rem;color:var(--cream-2);line-height:1.65}
 /* صور الكنيسة: دائرة كبيرة وحولها دوائر */
 .gal{display:grid;gap:var(--s-12);align-items:center}
 @media (min-width:960px){.gal{grid-template-columns:.8fr 1.2fr;gap:var(--s-16)}}
